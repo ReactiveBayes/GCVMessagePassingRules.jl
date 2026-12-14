@@ -6,6 +6,13 @@ All notable changes to GCVMessagePassingRules.jl are documented here. The format
 
 ## [Unreleased]
 
+### Fixed
+
+- The documentation builds again. MessagePassingRulesApproximations 1.1 moved its code into
+  `ExpectationApproximations.MPRACompat` and re-exports it, and its published inventory lists
+  the names under that module. The links to `GaussHermiteCubature` now name it there, as
+  `ExpectationApproximations.MPRACompat.GaussHermiteCubature`.
+
 ## [1.0.1] - 2026-10-25
 
 ### Changed

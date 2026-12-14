@@ -59,7 +59,7 @@ The algorithm of [`GCV`](@ref)'s rules: it carries the cubature that computes th
 
 # Keywords
 
-- `method`: a [`GaussHermiteCubature`](@extref MessagePassingRulesApproximations.GaussHermiteCubature),
+- `method`: a [`GaussHermiteCubature`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.GaussHermiteCubature),
   of any number of points. Default `GaussHermiteCubature(20)`. More points give more accurate
   moments at a higher cost.
 
@@ -68,7 +68,7 @@ A model names this algorithm only to change the number of points.
 # Throws
 
 An `ArgumentError` for a method other than a
-[`GaussHermiteCubature`](@extref MessagePassingRulesApproximations.GaussHermiteCubature): the
+[`GaussHermiteCubature`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.GaussHermiteCubature): the
 rules take the moments by cubature, through its points and weights.
 
 # Examples

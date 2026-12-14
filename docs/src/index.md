@@ -70,7 +70,7 @@ bivariate normal.
 
 [`GCVApproximation`](@ref)`(; method = GaussHermiteCubature(20))` is the node's
 [algorithm](@extref MessagePassingRulesBase glossary-algorithm). It carries the
-[`GaussHermiteCubature`](@extref MessagePassingRulesApproximations.GaussHermiteCubature) that
+[`GaussHermiteCubature`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.GaussHermiteCubature) that
 computes the moments of the messages towards `z`, `κ` and `ω`. The node declares its default
 instance, so a model does not need to name it, and names it only to change the number of points.
 The rules are declared for the default instance's type, so another approximation method finds no

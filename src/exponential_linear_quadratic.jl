@@ -9,7 +9,7 @@ p(x) ∝ \\exp\\Bigl(-\\tfrac12\\bigl(a x + b \\exp(c x + d x^2 / 2)\\bigr)\\Big
 
 the form of [`GCV`](@ref)'s messages towards `z`, `κ` and `ω`. It has no closed-form
 normalisation or moments: `approximation`, a
-[`GaussHermiteCubature`](@extref MessagePassingRulesApproximations.GaussHermiteCubature), computes
+[`GaussHermiteCubature`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.GaussHermiteCubature), computes
 `mean`, `var` and the other moments by weighting a standard normal.
 
 # Arguments
