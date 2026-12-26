@@ -34,3 +34,18 @@ import Pkg; Pkg.add("GCVMessagePassingRules")
   must be selected by some test. `make test test_args="name:rules"` selects items by tag, by
   name or by file; `make help` lists the other targets.
 - Julia 1.10 or later. MIT licence.
+
+## Credits
+
+The `GCV` node and its variational rules come from İsmail Şenöz's
+([@ismailsenoz](https://github.com/ismailsenoz)) message passing formulation of the hierarchical
+Gaussian filter [1, 2]. In ReactiveMP he added the rules towards `κ` and `ω`, in
+[ReactiveMP.jl#14](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/14) and
+[ReactiveMP.jl#16](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/16).
+
+1. İ. Şenöz and B. de Vries, "Online variational message passing in the hierarchical Gaussian
+   filter," IEEE International Workshop on Machine Learning for Signal Processing (MLSP), 2018.
+   [doi:10.1109/MLSP.2018.8517019](https://doi.org/10.1109/MLSP.2018.8517019)
+2. İ. Şenöz and B. de Vries, "Online message passing-based inference in the hierarchical Gaussian
+   filter," IEEE International Symposium on Information Theory (ISIT), 2020, pp. 2676–2681.
+   [doi:10.1109/ISIT44484.2020.9173980](https://doi.org/10.1109/ISIT44484.2020.9173980)
